@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="icon" type="images/jpeg" href="../images/logo.jpeg">
+    <title>City Explore - Holiday Planner</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .city-card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .city-card {
+            transition: 0.3s;
+        }
+
+        .city-card:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-light shadow-sm">
+        <div class="container-fluid">
+            <img src="../images/logo.jpeg" width="40px">
+            <h3>Holiday Planner</h3>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="destination.html">Destinations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="activities.html">Activities</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <div class="text-center mt-4">
+        <h2>Explore Cities 🌆</h2>
+        <p>Experience vibrant city life and culture</p>
+    </div>
+
+    <!-- City Cards -->
+    <div class="container mt-4 mb-5">
+        <div class="row g-4">
+
+            <!-- Chennai -->
+            <div class="col-md-4">
+                <div class="card city-card">
+                    <img src="../images/chennai.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Chennai</h5>
+                        <p>Beaches, temples, and rich culture.</p>
+                        <button class="btn btn-primary" onclick="window.location.href='book.html'">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bangalore -->
+            <div class="col-md-4">
+                <div class="card city-card">
+                    <img src="../images/bangalore.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Bangalore</h5>
+                        <p>IT hub with cool weather and nightlife.</p>
+                        <button class="btn btn-primary" onclick="window.location.href='book.html'">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mumbai -->
+            <div class="col-md-4">
+                <div class="card city-card">
+                    <img src="../images/mumbai.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Mumbai</h5>
+                        <p>City of dreams with beaches.</p>
+                        <button class="btn btn-primary" onclick="window.location.href='book.html'">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Delhi -->
+            <div class="col-md-4">
+                <div class="card city-card">
+                    <img src="../images/delhi.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Delhi</h5>
+                        <p>Capital city with history.</p>
+                        <button class="btn btn-primary" onclick="window.location.href='book.html'">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hyderabad -->
+            <div class="col-md-4">
+                <div class="card city-card">
+                    <img src="../images/hyderabad.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Hyderabad</h5>
+                        <p>Famous for biryani and Charminar.</p>
+                        <button class="btn btn-primary" onclick="window.location.href='book.html'">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kolkata -->
+            <div class="col-md-4">
+                <div class="card city-card">
+                    <img src="../images/kolkata.jpg" class="card-img-top">
+                    <div class="card-body">
+                        <h5>Kolkata</h5>
+                        <p>Cultural capital with heritage sites.</p>
+                        <button class="btn btn-primary" onclick="window.location.href='book.html'">Book Now</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy 2026 TVSS Travels</p>
+        <p>Created by Team TVSS Explorers</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
